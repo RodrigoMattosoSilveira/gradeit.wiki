@@ -1,0 +1,9 @@
+- `Administrator`: Can do anything, including creating a new Administrator;
+- `Executive`: TBD
+- `Superintendent`: TBD
+- `Principal`: TBD
+- `School Administrator`: TBD
+- `Teacher`: Defines a Course, if necessary. Uses the Course Catalog to instantiate a Class. Approves Students requests to take the Class. Divides the Class into Modules and Lessons. Collaborates with Principal, Superintendent, School Administrator to stablish the Class Milestones. Prepare Class Lessons. Hosts Class Sessions. Hands out Assignments, scores Assignments, communicates Assignments and Milestone Grades, plus Milestone Evaluations with Student, Parent, Superintendent, Principal, and School Administrator.
+- `Parent`: Linked to a Student, communicates with Teacher, as necessary, about their children Class performance.
+- `Student`: Signs up for Classes, attends their Sessions, learns Subjects, and executes Assignments.
+- `System`: The persona responsible for (control, data management, user experience, etc.).
