@@ -1,4 +1,5 @@
 * [Home](https://github.com/RodrigoMattosoSilveira/gradeit/wiki)
 * [Glossary](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/Glossary)
+* [Domains](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/Domains)
 * [Personas](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/Personas)
 * [Use Cases](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/Use-Cases)
