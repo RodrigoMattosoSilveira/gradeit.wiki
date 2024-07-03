@@ -28,6 +28,7 @@
 * `Extra Credit` - a scalar representing a number of points the Teacher uses to augment a Module or Quarterly grade; it can be a raw value or a derived value;
 * `Extra Credit Derived` - A scalar derived from the percent of one or more Assessment Grades;
 * `Extra Credit Raw` - Point(s) the Teacher awards/deducts to/from a Student for their behavior(s)/effort;
+* `Extra Problem`: An Assessment, requiring a solution consisting of steps related to a subject the student is learning, designed to reinforce learning and assess student progress; it is work above and beyond the normal Classwork, and is an excellent example of Extra Credit Raw;
 * `Final Test` - An Assessment, at the end of a Semester, covering only the Semester's Subjects, consisting of weighted questions and problems;
 * `Grade` - The Student Course Grade is an indicators of a student’s comprehension and mastery of the Subject, derived from standardized measures to evaluate academic performance while providing students valuable feedback to help them gauge their own understanding of course material and skill development; a score, between 0 and 100, or F and A+, calculated as one of: On Going Lesson Grade, Final Lesson Grade, On Going Module Grade, Final Module Grade, On Going Quarter Grade, Final Quarter Grade, On Going Semester Grade, Final Semester Grade, 
 * `Learning Goals` - the Teacher writes broad statements to describe their Courses aims, e.g., “The Course will introduce students to the Laws of Motion and their  applications.”
