@@ -1,11 +1,11 @@
 * `Assessment` - a means to collect evidence of student learning, consisting of unit of work a student performs to show evidence of learning; it has a Teacher, Subject, Module, Lesson, Type, the Exercise, and Resolution;
 * `Assessment Assignment` - An Assessment Tranche, Assigned to Students, covering a Module/Lesson, and including assigned and due date;
 * `Assessment Catalog` - A collection of all the Assessments; Teacher can add Assessments;
-* `Assessment Grade`: A scalar indicating the number of points a student earned on an Assessment, where 0 ≦ Score ≦ Value; the teacher assesses the Score as fractions of the Value (0, ¼,⅓, ½, ⅔, ¾, 1) and the System will compute the actual Score based on the Value;
+* `Assignment Grade`: A scalar indicating the number of points a student earned on an Assessment, where 0 ≦ Score ≦ Value; the teacher assesses the Score as fractions of the Value (0, ¼,⅓, ½, ⅔, ¾, 1) and the System will compute the actual Score based on the Value;
 * `Assessment Rubric` - a guide that lays out the performance expectations for an Assessment Type;
 * Assessment Tranche - A non-empty collection of Assessments selected from the Assessment Catalog and used for an as Assignment to Course's Module / Lesson;
 * `Assessment Type` -  One of Essay, Experiment, Extra Practice Problems,  Module Test, Quiz, Practice Problems, Review Questions, and Semester Final, which  are configured in the DB; it consists of the Assessment Type Name, the Teacher who defined it, and its Rubric; a Teacher can add a new Assessment Type;
-* `Assessment Value`: A scalar indicating the maximum number of points a student can earn on an Assessment; it has a default, and the Teacher ca configure it; for instance, a Problem Assessment Type might have a value of 1, whereas an Experiment 100; also, when Assigning it, the teach can change a particular  Problem Assessment to have a value of 4 points;
+* `Assignment Value`: A scalar indicating the maximum number of points a student can earn on an Assessment; it has a default, and the Teacher ca configure it; for instance, a Problem Assessment Type might have a value of 1, whereas an Experiment 100; also, when Assigning it, the teach can change a particular  Problem Assessment to have a value of 4 points;
 * `Class` - The Teacher created as the instance of a Course, consisting of Modules and Lessons. For instance a Class in Physics would have a "Newton's Laws" Module, with "The First - Inertia" and the "The Second Law - Motion". A Module often lasts two weeks and a Lesson from one to three days.
 * `Classroom` - a location where a Teacher and their Students gather to learn a Subject.
 * `Course`: A subject of study required for a degree, to take another Course, passing the school year, etc.
