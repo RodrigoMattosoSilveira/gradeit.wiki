@@ -1,6 +1,6 @@
 * [Home](https://github.com/RodrigoMattosoSilveira/gradeit/wiki)
 * [DDD](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/DDD)
-  * [Entities](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/Entities)
+  * [Entities](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/DDD-Entities)
   * [Value Objects]()
   * [Aggregates]()
   * [Services]()
