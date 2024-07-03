@@ -1,17 +1,21 @@
 * `Assessment` - a means to collect evidence of student learning, consisting of unit of work a student performs to show evidence of learning; it has a Teacher, Subject, Module, Lesson, Type, the Exercise, and Resolution;
 * `Assessment Assignment` - An Assessment Tranche, Assigned to Students, covering a Module/Lesson, and including assigned and due date;
 * `Assessment Catalog` - A collection of all the Assessments; Teacher can add Assessments;
-* `Assignment Grade`: A scalar indicating the number of points a student earned on an Assessment, where 0 ≦ Score ≦ Value; the teacher assesses the Score as fractions of the Value (0, ¼,⅓, ½, ⅔, ¾, 1) and the System will compute the actual Score based on the Value;
 * `Assessment Rubric` - a guide that lays out the performance expectations for an Assessment Type;
 * Assessment Tranche - A non-empty collection of Assessments selected from the Assessment Catalog and used for an as Assignment to Course's Module / Lesson;
 * `Assessment Type` -  One of Essay, Experiment, Extra Practice Problems,  Module Test, Quiz, Practice Problems, Review Questions, and Semester Final, which  are configured in the DB; it consists of the Assessment Type Name, the Teacher who defined it, and its Rubric; a Teacher can add a new Assessment Type;
+* `Assignment Date`: The date when the Teacher assigned the Assessment to the Class;
+* `Assignment Due`: The date when the students are to hand their Assignments to the Teacher;
+* `Assignment Grade`: A scalar indicating the number of points a student earned on an Assessment, where 0 ≦ Score ≦ Value; the teacher assesses the Score as fractions of the Value (0, ¼,⅓, ½, ⅔, ¾, 1) and the System will compute the actual Score based on the Value;
 * `Assignment Value`: A scalar indicating the maximum number of points a student can earn on an Assessment; it has a default, and the Teacher ca configure it; for instance, a Problem Assessment Type might have a value of 1, whereas an Experiment 100; also, when Assigning it, the teach can change a particular  Problem Assessment to have a value of 4 points;
-* `Class` - The Teacher created as the instance of a Course, consisting of Modules and Lessons. For instance a Class in Physics would have a "Newton's Laws" Module, with "The First - Inertia" and the "The Second Law - Motion". A Module often lasts two weeks and a Lesson from one to three days.
+* `Class` - An instance of a Course, cresated by a Teacher, consisting of Modules and Lessons. For instance a Class in Physics would have a "Newton's Laws" Module, with "The First - Inertia" and the "The Second Law - Motion". A Module often lasts two weeks and a Lesson from one to three days.
+* `Class Period` - A span of time at the end of which the Teacher delivers the enrolled Students their Grades and Evaluations;
+* `Class Roster`: All the students granted permission to enroll in a Class.
 * `Classroom` - a location where a Teacher and their Students gather to learn a Subject.
 * `Course`: A subject of study required for a degree, to take another Course, passing the school year, etc.
 * `Course Catalog`: A collection of all Courses; an Administrator or a Teacher can add a Course to the Course Catalog;  ([link](https://catalog.calpoly.edu/aboutthecatalog/), [link](https://www.coursestorm.com/blog/course-catalog-examples/), [link](https://learnexus.com/blog/course-catalog/))
 * `Course Milestones` - a point in time during where the Students take a Milestone Test, the Teacher grades it, computes their Milestone Grade, and provides the each Student with their Milestone Grade and Evaluation. For example, a semester long Course might include to Mid-Quarter and two Quarterly Milestones, and one Semester Milestone.
-*` Course, Approved Elective` - is course that students can choose from within the parameters set by their departments.
+*` Course, Approved Elective` - a course that students can choose from within the parameters set by their departments.
 * `Course, Major`:  designed to provide competence in the professional field in which a degree is earned. It is usually offered by the academic department in which the degree program is offered, but it may include courses from other departments.
 * `Course, Free Elective` - is a course that students can choose simply to pursue their own interests.
 * `Course, General Education (GE)`:  course that provides a common foundation of knowledge for all undergraduate programs. GE requirements are described in detail on the General Education page.
