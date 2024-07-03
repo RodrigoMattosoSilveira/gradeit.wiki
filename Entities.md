@@ -10,10 +10,11 @@ type Person struct {
 ```
 # Course
 type Course struct {
-Id         uint64
-Name       string
-Topic.     string
-Code       string
+   Id         uint64
+   Name       string
+   Topic      string
+   Code       string
+   GradeLevel string
 }
 ```
 
