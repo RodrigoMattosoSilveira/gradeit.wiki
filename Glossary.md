@@ -34,7 +34,8 @@
 * `Learning Goals` - the Teacher writes broad statements to describe their Courses aims, e.g., “The Course will introduce students to the Laws of Motion and their  applications.”
 * `Learning Objectives` - are statements of what the Teachers intends to cover in a learning experience. They tend to be, more specific than learning goals, not necessarily observable nor measurable, instructor-centered rather than student-centered, useful in helping you formulate more specific learning outcomes
 * `Learning Outcome` - describes in observable and measurable terms what a student is able to do as a result of completing a learning experience (e.g., lesson, experiment, module). The more granular they are (closer to a lesson, the easier they are to measure)
-* Lesson: A subset of a Module, usually covered in one to three days; its Assessments include Quizzes, Questions, Problems, Experiments, and Essays;
+* `Lesson`: A subset of a Module, usually covered in one to three days; its Assessments include Quizzes, Questions, Problems, Experiments, and Essays;
+* `Lesson Session`: A day when the Teacher and Students cover a Lesson's topic;
 * `Mid-Quarter` - A milestone between the start and end of a Quarter, where the Teacher evaluates Students' progress within the Quarter;
 * `Milestone Evaluation` - A written Teacher assessment of a Student performance during the Milestone period;
 * `Milestone Grade`: A number, between 0 and 100, computed using factors such as Tests (Final, Milestone / Module / Lesson), Reports (Experiment, Essays), and Extra Credits (Lesson, Module, and Milestone)
