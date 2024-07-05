@@ -2,7 +2,7 @@
 * [DDD](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/DDD)
   * [Entities](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/DDD-Entities)
   * [Value Objects]()
-  * [Aggregates]()
+  * [Aggregates](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/DDD-Aggregates)
   * [Services]()
   * [Repository]()
 * [Glossary](https://github.com/RodrigoMattosoSilveira/gradeit/wiki/Glossary)
