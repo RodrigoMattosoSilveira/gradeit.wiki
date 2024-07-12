@@ -4,6 +4,7 @@
    - Learning Goals
    - Learning Outcomes
 - `Bellwork`: An assignment that gets students busy right away (sometimes called a "bell ringer," "do now," "energizer," or "opening activity").
+- `Chapter`:
 - `Course`:
 - `Essay`:
 - `Evaluation`: 
