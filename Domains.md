@@ -1,7 +1,9 @@
+- `Agenda`: A plan for the day or class period that provides a framework for class activities.
 - `Assignment`: is one of Experiment, Test, Quiz, Essay, Questions, Essays, Problems, etc.; has a score. An assignment is of a Type (Experiment, Questions, Problems, Test), has one of more item, with each evaluation item having a grading value.
 - `Class`: has
    - Learning Goals
    - Learning Outcomes
+- `Bellwork`: An assignment that gets students busy right away (sometimes called a "bell ringer," "do now," "energizer," or "opening activity").
 - `Course`:
 - `Essay`:
 - `Evaluation`: 
