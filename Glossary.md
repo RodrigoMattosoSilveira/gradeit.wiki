@@ -1,4 +1,8 @@
+* `Agenda`: A plan for the day or class period that provides a framework for class activities.
 * `Assessment` - a means to collect evidence of student learning, consisting of unit of work a student performs to show evidence of learning; it has a Teacher, Subject, Module, Lesson, Type, the Exercise, and Resolution;
+* `Assignment`: is one of Experiment, Test, Quiz, Essay, Questions, Essays, Problems, etc.; has a score.
+* `Bellwork`: An assignment that gets students busy right away (sometimes called a "bell ringer," "do now," "energizer," or "opening activity").
+- `Class`: has Learning Goals, Learning Outcomes;
 * `Assessment Assignment` - An Assessment Tranche, Assigned to Students, covering a Module/Lesson, and including assigned and due date;
 * `Assessment Catalog` - A collection of all the Assessments; Teacher can add Assessments;
 * `Assessment Rubric` - a guide that lays out the performance expectations for an Assessment Type;
