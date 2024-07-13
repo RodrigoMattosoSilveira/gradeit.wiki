@@ -1,3 +1,5 @@
+The domain logic encodes the real-world business rules that determine data management (CRUD). It is contrasted with the remainder of the software that might be concerned with lower-level details of managing a database or managing the user experience, system infrastructure, or generally connecting various parts of the program.
+
 - `Agenda`: A plan for the day or class period that provides a framework for class activities.
 - `Assignment`: is one of Experiment, Test, Quiz, Essay, Questions, Essays, Problems, etc.; has a score. An assignment is of a Type (Experiment, Questions, Problems, Test), has one of more item, with each evaluation item having a grading value.
 - `Class`: has
@@ -19,4 +21,4 @@
 - `Rubric`:
 - `Semester`:
 - Subject:
-- Test::
+- Test:
